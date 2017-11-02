@@ -3,6 +3,7 @@
 | Internal | External PC |
 ---|---
 <img width="374" alt="internal" src="https://user-images.githubusercontent.com/382216/27097251-3c5c5dd8-5039-11e7-84b4-9ff529471bbc.png">  |   <img width="376" alt="external" src="https://user-images.githubusercontent.com/382216/27097255-3f713cf0-5039-11e7-9c9c-23f92267bc53.png">
+|  |  <img width="376" alt="external" src="https://user-images.githubusercontent.com/382216/32340263-15c26664-bfc8-11e7-81a0-ffe44044c93e.jpg">
 
 
 ### Keyboard Shortcuts
