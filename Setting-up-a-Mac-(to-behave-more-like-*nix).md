@@ -32,5 +32,5 @@
 ### Terminal
 <img width="455" alt="terminal" src="https://user-images.githubusercontent.com/382216/27097232-2ab0c6b4-5039-11e7-824f-d7c37d06830e.png">
 
-https://superuser.com/questions/100992/mousing-and-page-up-down-in-terminal-for-mac-os-x
-https://www.maketecheasier.com/fix-home-end-button-for-external-keyboard-mac/
+* https://superuser.com/questions/100992/mousing-and-page-up-down-in-terminal-for-mac-os-x
+* https://www.maketecheasier.com/fix-home-end-button-for-external-keyboard-mac/
