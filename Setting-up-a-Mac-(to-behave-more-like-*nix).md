@@ -30,7 +30,14 @@
 
 
 ### Terminal
-<img width="455" alt="terminal" src="https://user-images.githubusercontent.com/382216/27097232-2ab0c6b4-5039-11e7-824f-d7c37d06830e.png">
+<img width="667" alt="screen shot 2017-11-14 at 10 21 49 am" src="https://user-images.githubusercontent.com/382216/32791280-48be6042-c926-11e7-9626-f5c54c0b5edf.png">
+
+| Key | (type this) |
+|-----|---|
+| Home | CTRL A
+| END | CTRL D
+| Page Up | ESC[5~
+| Page Down | ESC[6~
 
 * https://superuser.com/questions/100992/mousing-and-page-up-down-in-terminal-for-mac-os-x
 * https://www.maketecheasier.com/fix-home-end-button-for-external-keyboard-mac/
